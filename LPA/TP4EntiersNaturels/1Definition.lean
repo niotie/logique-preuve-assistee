@@ -15,13 +15,6 @@ namespace Nat
 
 #reduce three
 
--- Incantation pour pouvoir utiliser des littéraux comme 1, 2, 45...
-instance : OfNat Nat n where
-  ofNat := aux n
-    where aux
-    | 0 => Nat.zero
-    | n+1 => Nat.succ (aux n)
-
 -- Incantation pour pouvoir utiliser #eval
 def repr_nat (n : Nat) (prio : _root_.Nat) : Std.Format := match n with
   | zero => "zero"
@@ -46,9 +39,6 @@ instance decidableEqNat (m n : Nat) : Decidable (m = n) := by
     | succ n' =>
       rw [Nat.succ.injEq]
       apply decidableEqNat
-
-
-#eval (3 : Nat) -- zero.succ.succ.succ
 
 
 /-
@@ -104,7 +94,7 @@ example : ∀ (m : Nat), m.succ ≠ zero := by
 #check (@Nat.rec :
   -- Étant donné un prédicat phi...
   (phi : Nat → Prop) →
-  -- ... une preuve que (phi 0) ...
+  -- ... une preuve que (phi zero) ...
   (init : phi zero) →
   -- ... et une preuve que phi est héréditaire ...
   (heredite : ∀ n, phi n → phi n.succ) →

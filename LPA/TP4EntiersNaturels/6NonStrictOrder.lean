@@ -45,6 +45,7 @@ theorem succ_le {m n : Nat} : m.succ ≤ n ↔ m < n := by
 
 -- ## Propriétés relatives à zero
 
+@[simp]
 theorem zero_le {m : Nat} : zero ≤ m := by
   sorry
 
@@ -72,7 +73,7 @@ theorem succ_le_succ_iff {m n : Nat} : m.succ ≤ n.succ ↔ m ≤ n :=
 theorem not_succ_le_self {n : Nat} : ¬ n.succ ≤ n := by
   sorry
 
-theorem not_succ_le_zero {n : Nat} : ¬ n.succ ≤ 0 := by
+theorem not_succ_le_zero {n : Nat} : ¬ n.succ ≤ zero := by
   sorry
 
 
@@ -80,8 +81,8 @@ theorem not_succ_le_zero {n : Nat} : ¬ n.succ ≤ 0 := by
 
 instance decidableLe (m n : Nat) : Decidable (m ≤ n) := by
   match m, n with
-  | 0, _ => exact isTrue zero_le
-  | succ _, 0 => exact isFalse not_succ_le_zero
+  | zero, _ => exact isTrue zero_le
+  | succ _, zero => exact isFalse not_succ_le_zero
   | succ _, succ _ => rw [succ_le_succ_iff]; apply decidableLe
 
 

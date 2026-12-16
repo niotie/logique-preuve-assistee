@@ -16,7 +16,7 @@ theorem pred_succ {m : Nat} : m.succ.pred = m := by
   sorry
 
 @[simp]
-theorem succ_pred {m : Nat} (h : m ≠ 0): m.pred.succ = m := by
+theorem succ_pred {m : Nat} (h : m ≠ zero): m.pred.succ = m := by
   -- rewrite [pred]  -- ne fonctionne pas !
   cases m with
   | zero => sorry

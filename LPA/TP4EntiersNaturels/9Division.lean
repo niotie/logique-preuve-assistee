@@ -8,8 +8,8 @@ namespace LPA.Nat
 -- Définition de la division euclidienne
 set_option linter.unusedVariables false in
 def div (a b : Nat) : Nat :=
-  if hb: b = 0 then 0
-  else if hab: a < b then 0
+  if hb: b = zero then zero
+  else if hab: a < b then zero
   else div (a - b) b
   termination_by a
   decreasing_by

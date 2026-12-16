@@ -23,7 +23,7 @@ theorem lt_succ_of_lt {m n : Nat} : m < n → m < n.succ := by
   exact lt.step
 
 
-/-! # Propriétés de lt relatives à 0 -/
+/-! # Propriétés de lt relatives à zero -/
 
 -- Aucun nombre n'est strictement inférieur à zéro
 theorem not_lt_zero {n : Nat} : ¬ n < zero := by
@@ -54,8 +54,8 @@ theorem succ_lt_succ_iff {m n : Nat} : m.succ < n.succ ↔ m < n := by
 
 instance decidableLt (m n : Nat) : Decidable (m < n) := by
   match m, n with
-  | _, 0 => exact isFalse not_lt_zero
-  | 0, succ _ => exact isTrue zero_lt_succ
+  | _, zero => exact isFalse not_lt_zero
+  | zero, succ _ => exact isTrue zero_lt_succ
   | succ _, succ _ => rw [succ_lt_succ_iff]; apply decidableLt
 
 

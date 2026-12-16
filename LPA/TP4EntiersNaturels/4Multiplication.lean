@@ -4,7 +4,7 @@ namespace LPA.Nat
 
 -- ## Multiplication : définition et propriétés
 
-variable (m n k : Nat)
+variable {m n k : Nat}
 
 -- Définition de la multiplication
 @[reducible]
