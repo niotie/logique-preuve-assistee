@@ -23,17 +23,17 @@ theorem surj_comp (h1 : surjective f) (h2 : surjective g) : surjective (g ∘ f)
 -- Seuls deux des quatres thèorèmes suivants sont vrais.
 -- Les démontrer, et trouver un contre-exemple pour chacun des deux autres.
 
--- example (h : injective (g ∘ f)) : injective g := by
---   fail
+theorem inj_left_of_inj_comp (h : injective (g ∘ f)) : injective g := by
+  sorry
 
--- theorem inj_right_of_inj_comp (h : injective (g ∘ f)) : injective f := by
---   fail
+theorem inj_right_of_inj_comp (h : injective (g ∘ f)) : injective f := by
+  sorry
 
--- theorem surj_left_of_surj_comp (h : surjective (g ∘ f)) : surjective g := by
---   fail
+theorem surj_left_of_surj_comp (h : surjective (g ∘ f)) : surjective g := by
+  sorry
 
--- theorem surj_right_of_surj_comp (h : surjective (g ∘ f)) : surjective f := by
---   fail
+theorem surj_right_of_surj_comp (h : surjective (g ∘ f)) : surjective f := by
+  sorry
 
 end inj_comp
 
@@ -43,13 +43,13 @@ section inter   -- ## Retour sur l'intersection des images
 -- Seul l'un des deux thèorèmes suivants est vrai.
 -- Le démontrer, et trouver un contre-exemple pour l'autre.
 
--- theorem inter_image_sub_image_inter_of_inj (h : injective f) :
---     f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
---   fail
+theorem inter_image_sub_image_inter_of_inj (h : injective f) :
+    f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
+  sorry
 
--- theorem inter_image_sub_image_inter_of_surj (h : surjective f) :
---     f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
---   fail
+theorem inter_image_sub_image_inter_of_surj (h : surjective f) :
+    f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
+  sorry
 
 
 end inter
@@ -60,17 +60,17 @@ section preimage_image  -- ## Retour sur image et préimage
 -- Seuls deux des quatres thèorèmes suivants sont vrais.
 -- Les démontrer, et trouver un contre-exemple pour chacun des deux autres.
 
--- theorem preimage_image_sub_of_inj (h : injective f) : f ⁻¹' (f '' s) ⊆ s := by
---   fail
+theorem preimage_image_sub_of_inj (h : injective f) : f ⁻¹' (f '' s) ⊆ s := by
+  sorry
 
--- theorem preimage_image_sub_of_surj (h : surjective f) : f ⁻¹' (f '' s) ⊆ s := by
---   fail
+theorem preimage_image_sub_of_surj (h : surjective f) : f ⁻¹' (f '' s) ⊆ s := by
+  sorry
 
--- theorem sub_image_preimage_of_inj (h : injective f) : t ⊆ f '' (f ⁻¹' t) := by
---   fail
+theorem sub_image_preimage_of_inj (h : injective f) : t ⊆ f '' (f ⁻¹' t) := by
+  sorry
 
--- theorem sub_image_preimage_of_surj (h : surjective f) : t ⊆ f '' (f ⁻¹' t) := by
---   fail
+theorem sub_image_preimage_of_surj (h : surjective f) : t ⊆ f '' (f ⁻¹' t) := by
+  sorry
 
 end preimage_image
 

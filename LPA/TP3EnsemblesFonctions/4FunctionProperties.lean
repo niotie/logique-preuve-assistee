@@ -9,8 +9,18 @@ variable {f : α → β} {g : β → γ}
 
 open Set
 
+section empty  -- ## Image de l'ensemble vide
+
+@[simp]
+theorem image_empty : f '' ∅ = ∅ := by
+  sorry
+
+end empty
+
+
 section singleton  -- ## Image d'un singleton
 
+@[simp]
 theorem image_singleton {x : α} : f '' {x} = {f x} := by
   sorry
 
@@ -33,11 +43,11 @@ section preimage_image -- ## Pré-image de l'image d'un ensemble
 -- Seul l'un de ces deux thèorèmes est vrai.
 -- Le démontrer, et trouver un contre-exemple pour l'autre.
 
--- theorem sub_preimage_image : s ⊆ f ⁻¹' (f '' s) := by
---   fail
+theorem sub_preimage_image : s ⊆ f ⁻¹' (f '' s) := by
+  sorry
 
--- theorem preimage_image_sub : f ⁻¹' (f '' s) ⊆ s := by
---   fail
+theorem preimage_image_sub : f ⁻¹' (f '' s) ⊆ s := by
+  sorry
 
 end preimage_image
 
@@ -47,11 +57,11 @@ section image_preimage  -- ## Image de la pré-image d'un ensemble
 -- Seul l'un de ces deux thèorèmes est vrai.
 -- Le démontrer, et trouver un contre-exemple pour l'autre.
 
--- theorem sub_image_preimage : t ⊆ f '' (f ⁻¹' t) := by
---   fail
+theorem sub_image_preimage : t ⊆ f '' (f ⁻¹' t) := by
+  sorry
 
--- theorem image_preimage_sub : f '' (f ⁻¹' (t)) ⊆ t := by
---   fail
+theorem image_preimage_sub : f '' (f ⁻¹' (t)) ⊆ t := by
+  sorry
 
 end image_preimage
 
@@ -86,10 +96,10 @@ theorem preimage_inter : f ⁻¹' ( t ∩ t') = f ⁻¹' t ∩ f ⁻¹' t' := by
 -- Seul l'un des deux thèorèmes suivants est vrai.
 -- Le démontrer, et trouver un contre-exemple pour l'autre.
 
--- theorem image_inter_sub_inter_image : f '' (s ∩ s') ⊆ f '' s ∩ f '' s' := by
---   fail
+theorem image_inter_sub_inter_image : f '' (s ∩ s') ⊆ f '' s ∩ f '' s' := by
+  sorry
 
--- theorem inter_image_sub_image_inter : f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
---   fail
+theorem inter_image_sub_image_inter : f '' s ∩ f '' s' ⊆ f '' (s ∩ s') := by
+  sorry
 
 end inter

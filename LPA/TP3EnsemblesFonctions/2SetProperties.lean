@@ -129,6 +129,10 @@ section compl  -- ## Propriétés du complémentaire
 theorem compl_compl : sᶜᶜ = s := by
   sorry
 
+@[simp]
+theorem compl_empty : ∅ᶜ = (univ : Set α) := by
+  sorry
+
 end compl
 
 
@@ -151,20 +155,20 @@ section exercice  -- Trouver l'intrus !
 -- L'une de ces propriétés est fausse. Trouvez un contre-exemple pour cette
 -- propriété, et démontrez les autres.
 
--- theorem sub_union_of_sub_or_sub (h : r ⊆ s ∨ r ⊆ t) : r ⊆ s ∪ t := by
---   fail
+theorem sub_union_of_sub_or_sub (h : r ⊆ s ∨ r ⊆ t) : r ⊆ s ∪ t := by
+  sorry
 
--- theorem sub_sub_of_sub_union (h : r ⊆ s ∪ t) : r ⊆ s ∨ r ⊆ t := by
---   fail
+theorem sub_sub_of_sub_union (h : r ⊆ s ∪ t) : r ⊆ s ∨ r ⊆ t := by
+  sorry
 
--- theorem sub_inter_of_sub_and_sub (h : r ⊆ s ∧ r ⊆ t) : r ⊆ s ∩ t := by
---   fail
+theorem sub_inter_of_sub_and_sub (h : r ⊆ s ∧ r ⊆ t) : r ⊆ s ∩ t := by
+  sorry
 
--- theorem sub_of_sub_inter_left (h : r ⊆ s ∩ t) : r ⊆ s := by
---   fail
+theorem sub_of_sub_inter_left (h : r ⊆ s ∩ t) : r ⊆ s := by
+  sorry
 
--- theorem sub_of_sub_inter_right (h : r ⊆ s ∩ t) : r ⊆ t := by
---   fail
+theorem sub_of_sub_inter_right (h : r ⊆ s ∩ t) : r ⊆ t := by
+  sorry
 
 end exercice
 
