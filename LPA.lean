@@ -1,0 +1,4 @@
+import LPA.TP1LogiqueProp
+import LPA.TP2LogiquePredicats
+import LPA.TP3EnsemblesFonctions
+import LPA.TP4EntiersNaturels

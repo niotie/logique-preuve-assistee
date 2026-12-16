@@ -4,6 +4,6 @@ import LPA.TP4EntiersNaturels.«3Addition»
 import LPA.TP4EntiersNaturels.«4Multiplication»
 import LPA.TP4EntiersNaturels.«5StrictOrder»
 import LPA.TP4EntiersNaturels.«6NonStrictOrder»
-import LPA.TP4EntiersNaturels.Subtraction
-import LPA.TP4EntiersNaturels.StrongInduction
-import LPA.TP4EntiersNaturels.Division
+import LPA.TP4EntiersNaturels.«7StrongInduction»
+import LPA.TP4EntiersNaturels.«8Subtraction»
+import LPA.TP4EntiersNaturels.«9Division»
